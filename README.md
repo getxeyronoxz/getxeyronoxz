@@ -2,10 +2,6 @@
 
 **Systems Engineer · Defensive Security · Local-First Architecture**
 
-<p align="center">
-  <img src="assets/xeyronox-logo.svg" alt="Xeyronox" width="480">
-</p>
-
 ## About
 
 - Build local-first, inspectable tools for defensive security, OSINT, systems engineering, and automation.
