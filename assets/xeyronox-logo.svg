@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Xeyronox logo">
+  <title>Xeyronox</title>
+  <desc>A restrained framed X emblem and classic serif wordmark.</desc>
+  <rect width="1200" height="300" fill="#FBFAF7"/>
+  <rect x="48" y="72" width="96" height="96" rx="3" fill="#FBFAF7" stroke="#D9D5CA" stroke-width="3"/>
+  <path d="M64 88 L120 144 M120 88 L64 144" fill="none" stroke="#171717" stroke-width="7" stroke-linecap="square"/>
+  <text x="176" y="153" fill="#171717" font-family="Georgia, 'Times New Roman', serif" font-size="92">Xeyronox</text>
+</svg>
