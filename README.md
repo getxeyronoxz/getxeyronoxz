@@ -10,10 +10,10 @@
 ## Featured Projects
 
 - [`open-merchant`](https://github.com/getxeyronoxz/open-merchant) — Closed.
+- ['Working Something']
 
 ## Connect
 
-- [Portfolio](https://xeyronox.pages.dev)
 - [GitHub](https://github.com/getxeyronoxz)
 - [X](https://x.com/xeyronox)
 - [Instagram](https://www.instagram.com/xeyronox)
