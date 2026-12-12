@@ -10,7 +10,7 @@
 ## Featured Projects
 
 - [`open-merchant`](https://github.com/getxeyronoxz/open-merchant) — Closed.
-- ['Working Something']
+- Working Something insane Project
 
 ## Connect
 
