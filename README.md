@@ -1,16 +1,16 @@
 # Xeyronox
 
-**Systems Engineer · Defensive Security · Local-First Architecture**
+**Deterministic code · Systems Engineering · Local-First Architecture**
 
 ## About
 
-- Build local-first, inspectable tools for defensive security, OSINT, systems engineering, and automation.
-- Prioritize data sovereignty, deterministic logic, and real operational utility; sensitive operational data stays on the operator's machine.
+- Build local-first, inspectable tools for systems engineering, defensive security, OSINT, and automation.
+- Prioritize data sovereignty, deterministic logic, and real operational utility; sensitive data stays on the operator's machine.
 
-## Featured Projects
+## Projects
 
-- [`open-merchant`](https://github.com/getxeyronoxz/open-merchant) — Closed.
-- Working Something insane Project
+- [`XGhostSignal`](https://github.com/getxeyronoxz/XGhostSignal) — Local-first OSINT & cellular intelligence workbench (Python / FastAPI).
+- [`open-merchant`](https://github.com/getxeyronoxz/open-merchant) — Local-first product decision workbench with deterministic decimal math & read-only MCP server (Closed).
 
 ## Connect
 
